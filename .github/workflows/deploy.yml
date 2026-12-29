@@ -3,6 +3,7 @@ name: Deploy to Gaia
 on:
   push:
     branches: [ "main" ]
+    paths-ignore: [ "README.md" ]
   workflow_dispatch:
 
 jobs:
